@@ -6,6 +6,28 @@ SOC Desk Lite is a cybersecurity dashboard built with React that simulates the w
 
 It provides a centralized interface to monitor simulated security events, analyze threat severity, investigate incidents and manage their lifecycle.
 
+## 📸 Screenshots
+
+### Security Command Center
+
+![Dashboard](screenshots/dashboard.png)
+
+### Security Alerts
+
+![Alerts](screenshots/alerts.png)
+
+### Incident Investigation
+
+![Investigation](screenshots/investigation.png)
+
+### Threat Simulation
+
+![Simulation](screenshots/simulation.png)
+
+### GitHub Repository
+
+![Repository](screenshots/github.png)
+
 ## 🚀 Features
 
 - Security monitoring dashboard

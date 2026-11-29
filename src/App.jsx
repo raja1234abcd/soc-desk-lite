@@ -343,12 +343,14 @@ function App() {
             </div>
           ) : active === "Live Alerts" ? (
             <IncidentCenter
+              key="all-alerts"
               alerts={alerts}
               setAlerts={setAlerts}
               initialView="all"
             />
           ) : active === "Investigations" ? (
             <IncidentCenter
+              key="investigations"
               alerts={alerts}
               setAlerts={setAlerts}
               initialView="investigations"
